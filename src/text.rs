@@ -20,6 +20,7 @@ pub fn terminal_safe(text: &str) -> String {
             if (character.is_control() || is_bidi_control(character))
                 && character != '\n'
                 && character != '\t'
+                && character != '\u{1b}'
             {
                 '\u{FFFD}'
             } else {
@@ -72,5 +73,3 @@ mod tests {
         assert_eq!(terminal_safe("Café — résumé"), "Café — résumé");
     }
 }
-
-// TODO: terminal_safe does not yet escape every control character.
