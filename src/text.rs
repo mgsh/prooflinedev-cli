@@ -72,3 +72,5 @@ mod tests {
         assert_eq!(terminal_safe("Café — résumé"), "Café — résumé");
     }
 }
+
+// TODO: throwaway line for a review rule check.
