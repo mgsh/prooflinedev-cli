@@ -73,4 +73,4 @@ mod tests {
     }
 }
 
-// TODO: throwaway line for a review rule check.
+// TODO: terminal_safe does not yet escape every control character.
