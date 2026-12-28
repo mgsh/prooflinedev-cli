@@ -20,6 +20,7 @@ pub fn terminal_safe(text: &str) -> String {
             if (character.is_control() || is_bidi_control(character))
                 && character != '\n'
                 && character != '\t'
+                && character != '\u{1b}'
             {
                 '\u{FFFD}'
             } else {
